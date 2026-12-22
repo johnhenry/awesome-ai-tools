@@ -187,6 +187,24 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for det
 
 ### Unified Routing & Aggregation Platforms
 
+#### **ai-panel**
+- **Type**: Self-hosted AI API gateway / token relay
+- **Website**: https://ai.dtok.io
+- **Repository**: https://github.com/ai-dashboad/ai-panel
+- **Models**: OpenAI-compatible and Anthropic-compatible upstreams
+- **Pricing**: MIT-licensed and self-hosted
+- **Key Features**:
+  - OpenAI and Anthropic compatibility, including cross-protocol conversion
+  - Multi-upstream key pool with automatic failover
+  - RPM/TPM rate limits
+  - Per-model, group, and customer ratio billing with prepaid balance settlement
+- **Installation**: Docker
+
+**Works with:**
+- Clients that support OpenAI-compatible or Anthropic-compatible APIs
+
+---
+
 #### **OpenRouter**
 - **Type**: Unified API gateway
 - **Website**: https://openrouter.ai/
