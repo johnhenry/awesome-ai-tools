@@ -695,6 +695,18 @@ The Model Context Protocol (MCP) is an open standard introduced by Anthropic in 
 
 ### Remote MCP Providers
 
+#### **Health Vietnam MCP**
+- **Type**: Zero-auth healthcare & clinical tools remote MCP provider
+- **Developer**: Health Vietnam
+- **Website**: https://healthvietnam.com
+- **Repository**: https://github.com/healthvietnam/healthvietnam.com
+- **Documentation**: https://healthvietnam.com/llms.txt
+- **Pricing**: Free (no authentication required)
+
+**Use Case:** 12 read-only clinical calculators (60 calculators total), 52 health quizzes, 5 SKILL.md packs, and 134,700+ Vietnam/BHYT facility lookups via zero-auth remote MCP (https://healthvietnam.com/mcp, educational reference only; Zero-PHI)
+
+---
+
 #### **Vercel MCP**
 - **Type**: Deployment platform MCP provider
 - **Developer**: Vercel

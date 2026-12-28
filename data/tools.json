@@ -816,6 +816,23 @@
           "name": "Remote MCP Providers",
           "tools": [
             {
+              "name": "Health Vietnam MCP",
+              "type": "Zero-auth healthcare & clinical tools remote MCP provider",
+              "developer": "Health Vietnam",
+              "website": "https://healthvietnam.com",
+              "repository": "https://github.com/healthvietnam/healthvietnam.com",
+              "documentation": "https://healthvietnam.com/llms.txt",
+              "pricing": "Free (no authentication required)",
+              "subsections": {
+                "useCase": {
+                  "title": "Use Case",
+                  "content": [
+                    "12 read-only clinical calculators (60 calculators total), 52 health quizzes, 5 SKILL.md packs, and 134,700+ Vietnam/BHYT facility lookups via zero-auth remote MCP (https://healthvietnam.com/mcp, educational reference only; Zero-PHI)"
+                  ]
+                }
+              }
+            },
+            {
               "name": "Vercel MCP",
               "type": "Deployment platform MCP provider",
               "developer": "Vercel",
