@@ -694,6 +694,19 @@ The Model Context Protocol (MCP) is an open standard introduced by Anthropic in 
 ---
 
 ### Remote MCP Providers
+#### **GenPlenty MCP**
+- **Type**: Hosted image and video generation over Streamable HTTP
+- **Developer**: Creative Value Technology Limited
+- **Website**: https://genplenty.com/
+- **Documentation**: https://github.com/CreativeValue/genplenty-mcp
+- **Models**: Discover available image and video models with `find_models`.
+- **Pricing**: Subscription credits for generation. Model lookup and quotes are free.
+- **Works with**: Claude Code, Codex and Cursor via OAuth with PKCE.
+
+**Use Case:** Quote a product illustration, save it to a project and use it as the first frame of a demo clip.
+
+---
+
 
 #### **Vercel MCP**
 - **Type**: Deployment platform MCP provider
